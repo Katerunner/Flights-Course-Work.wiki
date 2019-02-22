@@ -1,1 +1,1 @@
-![](https://www.flightdelayclaims4u.com/imagecache/article/blogs/top-20-things-to-do-when-your-flight-is-delayed.jpg)
+![](http://www.mozbot.co.uk/wp-content/uploads/2017/01/iStock-498884383.jpg)
