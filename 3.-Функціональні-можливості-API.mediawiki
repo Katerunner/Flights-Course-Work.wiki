@@ -1,13 +1,13 @@
 Робота буде включати в собі різні джерела даних.
 
 Серед них:
-* Статичні бази даних https://openflights.org/data.html:
+* Статичні бази даних:
 ** Аеропортів
 ** Маршрутів
 ** Повітряних суден
 ** Авіаліній
 
-* API сайту OpenWeather https://openweathermap.org/api за допомогою якого користувач може:
+* API сайту OpenWeather за допомогою якого користувач може:
 ** Визначатити погоду на даний момент за:
 *** координатами
 *** назвою міста
@@ -20,3 +20,9 @@
 
 
 * Тренкінг сайтів з динамічними даними про польоти і статус рейсів
+
+:- Статичні бази даних - https://openflights.org/data.html
+:- Open Weather - https://openweathermap.org/api
+:- Трекінг сайтів:
+* https://ru.flightaware.com/live/findflight?origin=LWO&destination=IEV
+* https://www.flightstats.com/v2/flight-tracker/route/LWO/IEV?year=2019&month=2&date=24&hour=12
