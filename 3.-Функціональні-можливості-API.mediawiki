@@ -24,5 +24,5 @@
 :- Статичні бази даних - https://openflights.org/data.html
 :- Open Weather - https://openweathermap.org/api
 :- Трекінг сайтів:
-* https://ru.flightaware.com/live/findflight?origin=LWO&destination=IEV
+* https://flightaware.com/live/findflight?origin=LWO&destination=IEV
 * https://www.flightstats.com/v2/flight-tracker/route/LWO/IEV?year=2019&month=2&date=24&hour=12
